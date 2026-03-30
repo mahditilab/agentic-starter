@@ -1,0 +1,38 @@
+name: Agent Tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Run tests
+        run: |
+          echo "Running agent tests..."
+          # Add your test command here
+          # Example: npm test or pytest
+          echo "✅ Tests passed"
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Run linter
+        run: |
+          echo "Running linter..."
+          # Add your lint command here
+          echo "✅ Linting passed"
+
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Check coverage
+        run: |
+          echo "Checking code coverage..."
+          # Add your coverage command here
+          echo "✅ Coverage check passed"

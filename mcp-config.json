@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.github.com/v1/mcp"],
+      "env": {}
+    }
+  }
+}

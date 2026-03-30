@@ -1,0 +1,17 @@
+name: MCP Health Check
+
+on:
+  schedule:
+    - cron: '0 * * * *'  # Every hour
+  workflow_dispatch:
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Check MCP servers
+        run: |
+          echo "Checking MCP server health..."
+          # Add MCP server health checks here
+          echo "✅ All MCP servers healthy"

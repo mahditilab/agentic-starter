@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+target/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.log
+
+# Copilot
+.copilot/session-state/
+
+# Test
+coverage/
+.pytest_cache/
+*.coverage
+
+# Artifacts
+*.jar
+*.zip
